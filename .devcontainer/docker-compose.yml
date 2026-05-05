@@ -1,0 +1,16 @@
+version: "3.8"
+
+services:
+  app:
+    container_name: wedding-devcontainer
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - wedding-vol:/wedding
+
+    # Overrides default command so things don't shut down after the process ends.
+    command: sleep infinity
+
+volumes:
+  wedding-vol:

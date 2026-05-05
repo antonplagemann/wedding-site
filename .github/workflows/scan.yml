@@ -1,0 +1,47 @@
+# =============================================================================
+# EXAMPLE FILE — adapt to your branch names and requirements before enabling.
+# This workflow is disabled (no automatic triggers). To enable it, replace
+# the 'on:' block with your desired trigger (e.g. pull_request).
+# =============================================================================
+name: Scan
+
+on:
+  workflow_dispatch: # disabled — enable and configure for your setup
+
+jobs:
+  scan:
+    name: ${{ matrix.name }}
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        include:
+          - name: Check Types
+            command: pnpm check
+          - name: Check Linting
+            command: pnpm lint
+          - name: Check Formatting
+            command: pnpm format:check
+          - name: Build App
+            command: pnpm build:dev
+          - name: Check for Vulnerabilities
+            command: pnpm audit --audit-level moderate
+    steps:
+      - uses: actions/checkout@v6
+      - name: Install pnpm
+        uses: pnpm/action-setup@v6
+      - name: Set up Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - name: Restore pnpm dependencies cache
+        uses: actions/cache/restore@v5
+        with:
+          path: |
+            ~/.pnpm-store
+            node_modules
+          key: pnpm_cache
+      - name: Install dependencies
+        run: pnpm i --frozen-lockfile
+      - name: ${{ matrix.name }} Execution
+        run: NODE_OPTIONS=--max_old_space_size=7168 ${{ matrix.command }}

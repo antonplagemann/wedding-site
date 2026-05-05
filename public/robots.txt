@@ -1,0 +1,24 @@
+User-agent: WhatsApp
+Allow: /
+
+User-agent: WhatsApp/2
+Allow: /
+
+User-agent: Slackbot
+Allow: /
+
+User-agent: TelegramBot
+Allow: /
+
+User-agent: Signal
+Allow: /
+
+User-agent: ms-teams
+Allow: /
+
+User-agent: discordbot
+Allow: /
+
+# Block all other bots by default
+User-agent: *
+Disallow: /

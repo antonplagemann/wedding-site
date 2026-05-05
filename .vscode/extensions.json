@@ -1,0 +1,18 @@
+{
+  "recommendations": [
+    // Required
+    "oxc.oxc-vscode",
+    "github.vscode-github-actions",
+    "DavidAnson.vscode-markdownlint",
+    "esbenp.prettier-vscode",
+    "Vue.volar",
+    "Nuxtr.nuxt-vscode-extentions",
+    "bradlc.vscode-tailwindcss",
+    // Recommended
+    "ms-vscode-remote.remote-containers",
+    "ms-azuretools.vscode-containers",
+    "IronGeek.vscode-env",
+    "vector-of-bool.gitflow",
+    "GitHub.copilot-chat"
+  ]
+}

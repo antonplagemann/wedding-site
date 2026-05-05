@@ -1,0 +1,62 @@
+<!-- app/spa-loading-template.html -->
+<!-- https://github.com/barelyhuman/snips/blob/dev/pages/css-loader.md -->
+<div class="loader"></div>
+<style>
+  @media (prefers-color-scheme: light) {
+    body {
+      background: #ffffff;
+    }
+    .loader {
+      border: solid 5px transparent;
+      border-top-color: #787878;
+      border-left-color: #787878;
+      border-bottom-color: #efefef;
+      border-right-color: #efefef;
+    }
+  }
+
+  @media (prefers-color-scheme: dark) {
+    body {
+      background: #101729;
+    }
+    .loader {
+      border: solid 5px transparent;
+      border-top-color: #efefef;
+      border-left-color: #efefef;
+      border-bottom-color: #787878;
+      border-right-color: #787878;
+    }
+  }
+
+  .loader {
+    display: block;
+    position: fixed;
+    z-index: 1031;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 60px;
+    height: 60px;
+    box-sizing: border-box;
+    border-radius: 50%;
+    -webkit-animation: loader 800ms linear infinite;
+    animation: loader 800ms linear infinite;
+  }
+
+  @-webkit-keyframes loader {
+    0% {
+      -webkit-transform: translate(-50%, -50%) rotate(0deg);
+    }
+    100% {
+      -webkit-transform: translate(-50%, -50%) rotate(360deg);
+    }
+  }
+  @keyframes loader {
+    0% {
+      transform: translate(-50%, -50%) rotate(0deg);
+    }
+    100% {
+      transform: translate(-50%, -50%) rotate(360deg);
+    }
+  }
+</style>

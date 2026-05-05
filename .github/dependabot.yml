@@ -1,0 +1,38 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: daily
+    open-pull-requests-limit: 15
+    target-branch: develop
+    groups:
+      minor-updates:
+        update-types:
+          - minor
+          - patch
+        exclude-patterns:
+          - sentry*
+          - typescript
+      sentry:
+        patterns:
+          - "@sentry*"
+      typescript:
+        patterns:
+          - typescript
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: daily
+    open-pull-requests-limit: 15
+    target-branch: develop
+
+  - package-ecosystem: docker
+    directory: /
+    schedule:
+      interval: daily
+
+  - package-ecosystem: devcontainers
+    directory: /
+    schedule:
+      interval: daily

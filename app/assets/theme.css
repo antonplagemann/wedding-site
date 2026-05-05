@@ -1,0 +1,42 @@
+:root {
+  --ui-container: var(--container-7xl);
+
+  /* Info color palette */
+  --color-blue-50: oklch(97.44% 0.01 216.62);
+  --color-blue-100: oklch(93.47% 0.02 213.41);
+  --color-blue-200: oklch(87.44% 0.03 215.05);
+  --color-blue-300: oklch(78.15% 0.06 218.64);
+  --color-blue-400: oklch(66.59% 0.08 220.97);
+  --color-blue-500: oklch(57.57% 0.08 223.07);
+  --color-blue-600: oklch(50.45% 0.07 227.75);
+  --color-blue-700: oklch(44.34% 0.05 230);
+  --color-blue-800: oklch(39.76% 0.04 233.57);
+  --color-blue-900: oklch(36.02% 0.03 237.44);
+  --color-blue-950: oklch(27.14% 0.03 236.67);
+
+  /* Primary color palette */
+  --color-orange-50: oklch(97.52% 0.01 60.57);
+  --color-orange-100: oklch(94.53% 0.03 64.44);
+  --color-orange-200: oklch(88.15% 0.07 57.78);
+  --color-orange-300: oklch(80.46% 0.11 54.08);
+  --color-orange-400: oklch(71.62% 0.16 45.61);
+  --color-orange-500: oklch(65% 0.2 39.35);
+  --color-orange-600: oklch(60.59% 0.2 35.4);
+  --color-orange-700: oklch(52.21% 0.18 33.37);
+  --color-orange-800: oklch(44.5% 0.14 31.52);
+  --color-orange-900: oklch(38.92% 0.12 32.11);
+  --color-orange-950: oklch(25.44% 0.08 30.21);
+
+  /* Success color palette */
+  --color-green-50: oklch(98.04% 0.01 138.71);
+  --color-green-100: oklch(95.94% 0.04 137.83);
+  --color-green-200: oklch(91.74% 0.07 138.91);
+  --color-green-300: oklch(85.36% 0.13 138.87);
+  --color-green-400: oklch(76.46% 0.17 139.54);
+  --color-green-500: oklch(73.32% 0.2 139.83);
+  --color-green-600: oklch(58.61% 0.16 139.79);
+  --color-green-700: oklch(49.54% 0.13 139.74);
+  --color-green-800: oklch(42.57% 0.11 139.86);
+  --color-green-900: oklch(37.41% 0.09 140.49);
+  --color-green-950: oklch(25.17% 0.06 140.56);
+}

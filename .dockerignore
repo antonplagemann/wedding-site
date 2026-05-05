@@ -1,0 +1,21 @@
+# .dockerignore
+**/*.map
+npm-debug.log*
+
+# node_modules is deliberately not ignored because of caching during builds
+
+# Irrelevant directories and files
+.devcontainer
+.github
+.husky
+.nuxt
+.output
+.sonarlint
+.vscode
+container
+storage
+.env
+.env.*
+.gitignore
+.prettierignore
+*.md

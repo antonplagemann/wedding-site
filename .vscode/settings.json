@@ -1,0 +1,79 @@
+{
+  "oxc.configPath": ".oxlintrc.jsonc",
+  "oxc.typeAware": true,
+  "oxc.enable": true,
+  "css.lint.unknownAtRules": "ignore",
+  "typescript.tsserver.maxTsServerMemory": 8192,
+  "typescript.tsserver.nodePath": "node",
+  "prettier.prettierPath": "node_modules/prettier",
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.gotoLocation.multipleDefinitions": "goto",
+  "editor.pasteAs.enabled": false,
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[vue]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[jsonc]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "json.schemas": [
+    {
+      "fileMatch": ["*.vue"],
+      "schema": {
+        "allowComments": true,
+        "allowTrailingCommas": true
+      }
+    },
+    {
+      "fileMatch": [".oxlintrc.jsonc"],
+      "schema": {
+        "allowComments": true,
+        "allowTrailingCommas": true
+      }
+    },
+    {
+      "fileMatch": [".oxlintrc.jsonc"],
+      "url": "/node_modules/oxlint/configuration_schema.json"
+    }
+  ],
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "ltex.language": "en-US",
+  "search.exclude": {
+    "**/node_modules/**": true,
+    "**/.output/**": true,
+    "**/.nuxt/**": true,
+    "**/.pnpm-store/**": true
+  },
+  "git.autofetch": false,
+  "gitflow.default.development": "develop",
+  "gitflow.default.production": "main",
+  "editor.formatOnSave": true,
+  "nuxtr.defaultPackageManager": "pnpm",
+  "nuxtr.openItemsAfterCreation": true,
+  "nuxtr.piniaFiles.defaultTemplate": "setup",
+  "nuxtr.vueFiles.style.alwaysScoped": true,
+  "files.associations": {
+    "*.css": "tailwindcss"
+  },
+  "editor.quickSuggestions": {
+    "strings": "on"
+  },
+  "tailwindCSS.experimental.classRegex": [
+    ["ui:\\s*{([^)]*)\\s*}", "[\"'`]([^\"'`]*).*?[\"'`]"],
+    ["/\\*\\s?ui\\s?\\*/\\s*{([^;]*)}", ":\\s*[\"'`]([^\"'`]*).*?[\"'`]"]
+  ],
+  "tailwindCSS.classAttributes": ["class", "className", "ngClass", "ui"],
+  "editor.stickyScroll.enabled": false,
+  "github.copilot.chat.commitMessageGeneration.instructions": [
+    {
+      "text": "Use conventional commit message format. Always add a scope. Use imperative mood. Use past tense. Use the following format: <type>(<scope>): <description>"
+    }
+  ]
+}

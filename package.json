@@ -1,0 +1,91 @@
+{
+  "name": "wedding",
+  "version": "0.0.1",
+  "description": "The wedding invitation website",
+  "author": "Anton Honda",
+  "license": "MIT",
+  "type": "module",
+  "packageManager": "pnpm@10.33.2",
+  "lint-staged": {
+    "**/*": "pnpx prettier --write --ignore-unknown"
+  },
+  "prettier": {
+    "plugins": [
+      "prettier-plugin-tailwindcss"
+    ]
+  },
+  "scripts": {
+    "prepare": "pnpx husky",
+    "format": "pnpx prettier --write .",
+    "format:check": "pnpx prettier --check .",
+    "check": "nuxt prepare && vue-tsc -b --noEmit",
+    "build": "nuxt build",
+    "dep": "./deploy.sh",
+    "bd": "pnpm build && pnpm dep",
+    "start": "node --env-file .env .output/server/index.mjs",
+    "dev": "nuxt dev --no-fork",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "lint": "pnpm oxlint && pnpm eslint",
+    "lint:fix": "pnpm oxlint:fix && pnpm eslint:fix",
+    "oxlint": "oxlint --type-aware --config .oxlintrc.jsonc",
+    "oxlint:fix": "oxlint --type-aware --fix --config .oxlintrc.jsonc",
+    "oxlint:migrate": "pnpx @oxlint/migrate --type-aware .oxlintrc-new.json",
+    "eslint": "NODE_OPTIONS=--max_old_space_size=7168 eslint .",
+    "eslint:fix": "NODE_OPTIONS=--max_old_space_size=7168 eslint . --fix",
+    "ngrok": "ngrok http 3000",
+    "upgrade": "pnpx nuxi@latest upgrade --force",
+    "postinstall": "nuxt prepare",
+    "ut": "nuxt prepare"
+  },
+  "dependencies": {
+    "@fancyapps/ui": "^6.1.14",
+    "@iconify-json/lucide": "^1.2.105",
+    "@nuxt/eslint": "^1.15.2",
+    "@nuxt/ui": "^4.7.1",
+    "@pinia/nuxt": "^0.11.3",
+    "@types/better-sqlite3": "^7.6.13",
+    "@vueuse/components": "^14.3.0",
+    "@vueuse/core": "^14.3.0",
+    "@vueuse/nuxt": "^14.3.0",
+    "better-sqlite3": "^12.9.0",
+    "csv-stringify": "^6.7.0",
+    "fflate": "^0.8.2",
+    "jose": "^6.2.3",
+    "js-confetti": "^0.13.1",
+    "pinia": "^3.0.4",
+    "tailwindcss": "^4.2.4",
+    "vue": "^3.5.33",
+    "vue-router": "^5.0.6",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "@vue/eslint-config-prettier": "^10.2.0",
+    "eslint": "^10.3.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-oxlint": "^1.62.0",
+    "eslint-plugin-prettier": "^5.5.5",
+    "nitropack": "^2.13.4",
+    "nuxi": "^3.35.1",
+    "nuxt": "^4.4.2",
+    "nuxt-security": "^2.5.1",
+    "oxlint": "^1.62.0",
+    "oxlint-tsgolint": "^0.22.1",
+    "prettier": "^3.8.3",
+    "prettier-plugin-tailwindcss": "^0.8.0",
+    "typescript": "^6.0.3",
+    "vue-tsc": "^3.2.8"
+  },
+  "pnpm": {
+    "overrides": {},
+    "onlyBuiltDependencies": [
+      "@parcel/watcher",
+      "@tailwindcss/oxide",
+      "better-sqlite3",
+      "esbuild",
+      "unrs-resolver",
+      "vue-demi"
+    ]
+  }
+}

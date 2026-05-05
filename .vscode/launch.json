@@ -1,0 +1,33 @@
+{
+  // Use IntelliSense to learn about possible attributes.
+  // Hover to view descriptions of existing attributes.
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "server: nuxt",
+      "outputCapture": "std",
+      "program": "${workspaceFolder}/node_modules/nuxt/bin/nuxt.mjs",
+      "env": {
+        "CONFIG_MODE": "Debugger",
+        "NODE_OPTIONS": "--max_old_space_size=7168"
+      },
+      "preLaunchTask": "dev cleanup",
+      "args": ["dev", "--no-fork"]
+    },
+    {
+      "type": "msedge",
+      "request": "launch",
+      "name": "client: msedge",
+      "url": "http://localhost:3000",
+      "webRoot": "${workspaceFolder}"
+    }
+  ],
+  "compounds": [
+    {
+      "name": "fullstack: nuxt",
+      "configurations": ["server: nuxt", "client: msedge"]
+    }
+  ]
+}

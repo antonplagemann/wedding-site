@@ -1,0 +1,102 @@
+{
+  "categories": {
+    "correctness": "error",
+    "suspicious": "error",
+    "pedantic": "off",
+    "perf": "error",
+    "style": "error",
+  },
+  "plugins": [
+    "eslint",
+    "typescript",
+    "unicorn",
+    "oxc",
+    "import",
+    "jsdoc",
+    "promise",
+  ],
+  "env": {
+    "es2024": true,
+  },
+  "ignorePatterns": [
+    ".*/**",
+    "**/.env",
+    "**/.env.*",
+    "!**/.env.example",
+    "node_modules",
+    "patches",
+    "public",
+  ],
+  "rules": {
+    // Configured/Additional rules
+    "eslint/no-console": "error",
+    "unicorn/switch-case-braces": ["error", "avoid"],
+    // Disabled rules
+    "eslint/sort-keys": "off",
+    "eslint/no-magic-numbers": "off",
+    "eslint/no-ternary": "off",
+    "eslint/curly": "off",
+    "eslint/no-await-in-loop": "off",
+    "eslint/no-continue": "off",
+    "eslint/func-style": "off",
+    "eslint/id-length": "off",
+    "eslint/max-params": "off",
+    "eslint/init-declarations": "off",
+    "eslint/no-duplicate-imports": "off",
+    "eslint/guard-for-in": "off",
+    "eslint/sort-imports": "off",
+    "eslint/no-shadow": "off",
+    "eslint/max-statements": "off",
+    "typescript/consistent-return": "off",
+    "eslint/capitalized-comments": "off",
+    "jsdoc/check-tag-names": "off",
+    "import/exports-last": "off",
+    "import/group-exports": "off",
+    "import/no-named-export": "off",
+    "import/no-unassigned-import": "off",
+    "import/prefer-default-export": "off",
+    "import/no-anonymous-default-export": "off",
+    "unicorn/numeric-separators-style": "off",
+    "unicorn/filename-case": "off",
+    "unicorn/no-array-method-this-argument": "off",
+    "unicorn/no-null": "off",
+    "unicorn/no-thenable": "off",
+    "unicorn/prefer-dom-node-text-content": "off",
+    "promise/always-return": "off",
+    "promise/prefer-await-to-then": "off",
+    "promise/prefer-await-to-callbacks": "off",
+    "typescript/no-unsafe-type-assertion": "off",
+    "typescript/consistent-indexed-object-style": "off",
+    "typescript/unbound-method": "off",
+    "typescript/consistent-type-definitions": "off",
+    "unicorn/no-array-reverse": "off", // too new (Baseline 2023)
+    "unicorn/no-array-sort": "off", // too new (Baseline 2023)
+  },
+  "globals": {},
+  "overrides": [
+    {
+      "files": ["app/**"],
+      "env": {
+        "browser": true,
+      },
+      "plugins": ["vue"],
+    },
+    {
+      "files": ["server/**", "nuxt.config.ts"],
+      "env": {
+        "node": true,
+      },
+      "plugins": ["node"],
+      "rules": {
+        "import/no-nodejs-modules": "off",
+      },
+    },
+    {
+      "files": ["shared/**"],
+      "env": {
+        "shared-node-browser": true,
+      },
+      "plugins": ["node"],
+    },
+  ],
+}

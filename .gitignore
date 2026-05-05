@@ -1,0 +1,49 @@
+# Nuxt dev/build outputs
+.output
+.data
+.nuxt
+.nitro
+.cache
+dist
+
+# Node dependencies
+node_modules
+.pnpm-store
+
+# Logs
+*.log
+
+# Misc
+.DS_Store
+.fleet
+.idea
+
+# Local env files
+.env
+.env.*
+!.env.example
+
+# Wedding config (local overrides — copy from wedding.config.example.ts)
+app/wedding.config.ts
+
+# Deploy script (local overrides — copy from deploy.example.sh)
+deploy.sh
+
+# Temp folder
+tmp
+
+# Database file
+*.sqlite
+
+# Personal images (replace with your own)
+app/assets/ringhands.jpg
+app/assets/snowhands.jpg
+public/banner.jpg
+
+# Personal images (replace with your own)
+app/assets/ringhands.jpg
+app/assets/snowhands.jpg
+public/banner.jpg
+
+# Wedding photos (served as static files, not committed)
+public/b95ce669/

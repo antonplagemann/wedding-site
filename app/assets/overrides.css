@@ -1,0 +1,7 @@
+h2 {
+  @apply font-light tracking-widest;
+}
+
+h3 {
+  @apply text-xl font-light;
+}
